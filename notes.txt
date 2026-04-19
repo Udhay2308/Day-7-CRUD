@@ -1,0 +1,5 @@
+Schema => Database ko ye batana ki hum h=jo data store karna chahte hain...uska format kya hoga.
+ex => {
+        title: String,
+        description:String,
+      }
