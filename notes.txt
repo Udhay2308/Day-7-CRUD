@@ -1,5 +1,9 @@
-Schema => Database ko ye batana ki hum h=jo data store karna chahte hain...uska format kya hoga.
+Schema => Database ko ye batana ki hum jo data store karna chahte hain...uska format kya hoga.
 ex => {
         title: String,
         description:String,
       }
+
+To perform any kind of operation in the database we require a model.so we create model using mongoose.
+ex => const notemodel = mongoose.model("Notes",noteSchema)// Notes uss collection(data of same format) 
+      ka naam hai jisme hum notes store krenge.
